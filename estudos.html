@@ -1,56 +1,104 @@
-<main>
 
-    <section class="studies">
+<!DOCTYPE html>
+<html lang="pt-BR">
 
-        <p class="section-label">04 — ESTUDOS E APRENDIZADOS</p>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <h2>Aprendizado em construção.</h2>
+    <title>Estudos | Meu Portfólio</title>
 
-        <p class="section-description">
-            Alguns dos recursos que utilizo para estudar,
-            praticar e desenvolver minhas habilidades.
-        </p>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-        <div class="study-list">
+<body>
 
-            <a href="https://developer.mozilla.org/pt-BR/"
-               target="_blank" rel="noopener noreferrer">
-                <div>
-                    <h3>MDN Web Docs</h3>
-                    <p>Documentação de HTML, CSS e JavaScript.</p>
-                </div>
-                <span>↗</span>
-            </a>
+    <header>
+        <nav class="navbar">
 
-            <a href="https://exercism.org/tracks/python"
-               target="_blank" rel="noopener noreferrer">
-                <div>
-                    <h3>Exercism</h3>
-                    <p>Exercícios práticos de Python.</p>
-                </div>
-                <span>↗</span>
-            </a>
+            <a href="index.html" class="logo">meu portfólio.</a>
 
-            <a href="https://www.tinkercad.com/"
-               target="_blank" rel="noopener noreferrer">
-                <div>
-                    <h3>Tinkercad</h3>
-                    <p>Simulação de circuitos e Arduino.</p>
-                </div>
-                <span>↗</span>
-            </a>
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Abrir menu" aria-expanded="false">
+                ☰
+            </button>
 
-            <a href="https://www.netacad.com/"
-               target="_blank" rel="noopener noreferrer">
-                <div>
-                    <h3>Cisco Networking Academy</h3>
-                    <p>Cursos e conteúdos sobre tecnologia.</p>
-                </div>
-                <span>↗</span>
-            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="interesses.html">Interesses</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="estudos.html">Estudos</a></li>
+                <li><a href="inspiracoes.html">Inspirações</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
 
-        </div>
+        </nav>
+    </header>
 
-    </section>
+    <main>
 
-</main>
+        <section class="studies">
+
+            <p class="section-label">04 — ESTUDOS E APRENDIZADOS</p>
+
+            <h2>Aprendizado em construção.</h2>
+
+            <p class="section-description">
+                Alguns dos recursos que utilizo para estudar,
+                praticar e desenvolver minhas habilidades.
+            </p>
+
+            <div class="study-list">
+
+                <a href="https://developer.mozilla.org/pt-BR/"
+                   target="_blank" rel="noopener noreferrer">
+                    <div>
+                        <h3>MDN Web Docs</h3>
+                        <p>Documentação de HTML, CSS e JavaScript.</p>
+                    </div>
+                    <span>↗</span>
+                </a>
+
+                <a href="https://exercism.org/tracks/python"
+                   target="_blank" rel="noopener noreferrer">
+                    <div>
+                        <h3>Exercism</h3>
+                        <p>Exercícios práticos de Python.</p>
+                    </div>
+                    <span>↗</span>
+                </a>
+
+                <a href="https://www.tinkercad.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    <div>
+                        <h3>Tinkercad</h3>
+                        <p>Simulação de circuitos e Arduino.</p>
+                    </div>
+                    <span>↗</span>
+                </a>
+
+                <a href="https://www.netacad.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    <div>
+                        <h3>Cisco Networking Academy</h3>
+                        <p>Cursos e conteúdos sobre tecnologia.</p>
+                    </div>
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Meu Portfólio</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+```
