@@ -1,30 +1,36 @@
-
 const menuToggle = document.getElementById("menu-toggle");
 const navLinks = document.getElementById("nav-links");
 
 // Abrir e fechar menu
-menuToggle.addEventListener("click", function() {
+if (menuToggle && navLinks) {
 
-    navLinks.classList.toggle("active");
+    menuToggle.addEventListener("click", function() {
 
-    const aberto = navLinks.classList.contains("active");
+        navLinks.classList.toggle("active");
 
-    menuToggle.setAttribute("aria-expanded", aberto);
+        const aberto = navLinks.classList.contains("active");
 
-});
-
-// Fechar menu ao clicar em um link
-document.querySelectorAll(".nav-links a").forEach(function(link) {
-
-    link.addEventListener("click", function() {
-
-        navLinks.classList.remove("active");
-        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-expanded", aberto);
 
     });
 
-});
+    // Fechar menu ao clicar em um link
+    document.querySelectorAll(".nav-links a").forEach(function(link) {
+
+        link.addEventListener("click", function() {
+
+            navLinks.classList.remove("active");
+            menuToggle.setAttribute("aria-expanded", "false");
+
+        });
+
+    });
+
+}
 
 // Atualizar ano automaticamente
-document.getElementById("year").textContent =
-    new Date().getFullYear();
+const year = document.getElementById("year");
+
+if (year) {
+    year.textContent = new Date().getFullYear();
+}
