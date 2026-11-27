@@ -1,48 +1,96 @@
-<main>
 
-    <section class="interests">
+<!DOCTYPE html>
+<html lang="pt-BR">
 
-        <p class="section-label">02 — MEUS INTERESSES</p>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <h2>O que desperta minha curiosidade?</h2>
+    <title>Interesses | Meu Portfólio</title>
 
-        <p class="section-description">
-            Estou construindo minha trajetória na tecnologia
-            e explorando diferentes áreas para descobrir
-            onde posso desenvolver meu potencial.
-        </p>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-        <div class="interest-grid">
+<body>
 
-            <div class="interest-card">
-                <span>01</span>
-                <h3>Desenvolvimento de Software</h3>
-                <p>
-                    Criar aplicações e soluções utilizando
-                    linguagens de programação.
-                </p>
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">meu portfólio.</a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Abrir menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="interesses.html">Interesses</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="estudos.html">Estudos</a></li>
+                <li><a href="inspiracoes.html">Inspirações</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="interests">
+
+            <p class="section-label">02 — MEUS INTERESSES</p>
+
+            <h2>O que desperta minha curiosidade?</h2>
+
+            <p class="section-description">
+                Estou construindo minha trajetória na tecnologia
+                e explorando diferentes áreas para descobrir
+                onde posso desenvolver meu potencial.
+            </p>
+
+            <div class="interest-grid">
+
+                <div class="interest-card">
+                    <span>01</span>
+                    <h3>Desenvolvimento de Software</h3>
+                    <p>
+                        Criar aplicações e soluções utilizando
+                        linguagens de programação.
+                    </p>
+                </div>
+
+                <div class="interest-card">
+                    <span>02</span>
+                    <h3>Desenvolvimento Web</h3>
+                    <p>
+                        Construir sites e experiências digitais
+                        que unam funcionalidade e criatividade.
+                    </p>
+                </div>
+
+                <div class="interest-card">
+                    <span>03</span>
+                    <h3>Tecnologia e Inovação</h3>
+                    <p>
+                        Explorar novas tecnologias e desenvolver
+                        soluções para problemas reais.
+                    </p>
+                </div>
+
             </div>
 
-            <div class="interest-card">
-                <span>02</span>
-                <h3>Desenvolvimento Web</h3>
-                <p>
-                    Construir sites e experiências digitais
-                    que unam funcionalidade e criatividade.
-                </p>
-            </div>
+        </section>
 
-            <div class="interest-card">
-                <span>03</span>
-                <h3>Tecnologia e Inovação</h3>
-                <p>
-                    Explorar novas tecnologias e desenvolver
-                    soluções para problemas reais.
-                </p>
-            </div>
+    </main>
 
-        </div>
+    <footer>
+        <p>© <span id="year"></span> Meu Portfólio</p>
+    </footer>
 
-    </section>
+    <script src="script.js"></script>
 
-</main>
+</body>
+</html>
+```
