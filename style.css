@@ -1,0 +1,759 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=DM+Sans:wght@400;500;700&display=swap');
+
+/* ==========================================================
+   PALETA E FONTES  (mude aqui e o site inteiro muda)
+   ========================================================== */
+
+:root {
+    --bg:       #F7F1E8;   /* bege claro, fundo principal */
+    --card:     #FBF7F0;   /* bege quase branco, cards */
+    --sand:     #EDE3D3;   /* areia, fundo de seções */
+    --latte:    #DCCBB6;   /* latte, detalhes e círculos */
+    --caramel:  #A0714B;   /* caramelo, destaques */
+    --coffee:   #6B4F3A;   /* marrom médio */
+    --espresso: #33241C;   /* marrom escuro, texto */
+    --muted:    #6F5B4D;   /* texto de apoio */
+    --line:     #D9CCBA;   /* linhas suaves */
+
+    --display: 'Fraunces', Georgia, serif;
+    --body: 'DM Sans', Arial, sans-serif;
+
+    --soft-shadow: 0 10px 30px rgba(51, 36, 28, 0.08);
+    --pad-x: 9%;
+}
+
+/* ==========================================================
+   GERAL
+   ========================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--espresso);
+    font-family: var(--body);
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+::selection {
+    background: var(--latte);
+    color: var(--espresso);
+}
+
+:focus-visible {
+    outline: 2px solid var(--caramel);
+    outline-offset: 3px;
+}
+
+.inspiration :focus-visible,
+.contact :focus-visible {
+    outline-color: var(--latte);
+}
+
+img {
+    max-width: 100%;
+}
+
+/* ==========================================================
+   MENU
+   ========================================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    padding: 20px var(--pad-x);
+    background-color: rgba(247, 241, 232, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--display);
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--espresso);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 34px;
+}
+
+.nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    padding-bottom: 4px;
+    border-bottom: 1px solid transparent;
+    transition: color 0.25s, border-color 0.25s;
+}
+
+.nav-links a:hover {
+    color: var(--espresso);
+    border-bottom-color: var(--caramel);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* ==========================================================
+   ETIQUETAS (subtitle e section-label)
+   ========================================================== */
+
+.subtitle,
+.section-label {
+    display: inline-block;
+    margin-bottom: 22px;
+    padding: 5px 15px;
+    background-color: var(--sand);
+    color: var(--coffee);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    line-height: 1.4;
+}
+
+/* ==========================================================
+   INÍCIO
+   ========================================================== */
+
+.hero {
+    min-height: 620px;
+    padding: 90px var(--pad-x);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.hero h1 {
+    font-family: var(--display);
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin-bottom: 26px;
+}
+
+.hero h1 span,
+.project-detail > h1 span {
+    color: var(--caramel);
+    font-style: italic;
+}
+
+.description {
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 470px;
+    margin-bottom: 34px;
+}
+
+/* ---------- Botão ---------- */
+
+.button {
+    display: inline-block;
+    background-color: var(--espresso);
+    color: var(--bg);
+    padding: 14px 30px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: background-color 0.25s, transform 0.25s;
+}
+
+.button:hover {
+    background-color: var(--coffee);
+    transform: translateY(-2px);
+}
+
+/* ---------- Visual do início ---------- */
+
+.hero-visual {
+    text-align: center;
+    animation: fade-in 0.9s ease both;
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.visual-circle {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: var(--latte);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.visual-circle::before {
+    content: "";
+    position: absolute;
+    inset: 14px;
+    border: 1px solid var(--coffee);
+    border-radius: 50%;
+    opacity: 0.45;
+}
+
+.visual-circle span {
+    font-family: var(--display);
+    color: var(--coffee);
+    font-size: 72px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.visual-circle p {
+    color: var(--coffee);
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0;
+    margin-top: 6px;
+}
+
+.visual-caption {
+    display: block;
+    margin-top: 24px;
+    font-size: 14px;
+    color: var(--muted);
+    letter-spacing: 0;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    display: block;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(51, 36, 28, 0.14);
+}
+
+/* ==========================================================
+   SOBRE / PROJETOS / CONTATO (base)
+   ========================================================== */
+
+.about,
+.projects,
+.interests,
+.study,
+.inspiration,
+.contact {
+    padding: 100px var(--pad-x);
+}
+
+.about h2,
+.projects h2,
+.interests h2,
+.study h2,
+.contact h2,
+.inspiration h2 {
+    font-family: var(--display);
+    font-size: clamp(32px, 4.5vw, 44px);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+    margin-bottom: 22px;
+}
+
+.about {
+    background-color: var(--sand);
+}
+
+.about > p:not(.section-label),
+.contact > p:not(.section-label) {
+    max-width: 620px;
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.85;
+}
+
+/* ==========================================================
+   PROJETOS
+   ========================================================== */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 45px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 270px;
+    padding: 32px;
+    background-color: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--soft-shadow);
+}
+
+.project-card span,
+.interest-card span {
+    display: inline-block;
+    padding: 3px 12px;
+    background-color: var(--sand);
+    color: var(--coffee);
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+.project-card h3 {
+    font-family: var(--display);
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 1.15;
+    margin: 22px 0 12px;
+}
+
+.project-card p {
+    flex-grow: 1;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.project-card a {
+    color: var(--coffee);
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px solid var(--caramel);
+    padding-bottom: 2px;
+    transition: color 0.25s;
+}
+
+.project-card a:hover {
+    color: var(--caramel);
+}
+
+/* ==========================================================
+   INTERESSES
+   ========================================================== */
+
+.section-description {
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin-bottom: 35px;
+}
+
+.interest-grid,
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.interest-card,
+.feature-card {
+    padding: 28px;
+    background-color: var(--sand);
+    border-radius: 18px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.interest-card:hover,
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--soft-shadow);
+}
+
+.interest-card span {
+    background-color: var(--bg);
+}
+
+.interest-card h3,
+.feature-card h3 {
+    font-family: var(--display);
+    font-size: 22px;
+    font-weight: 500;
+    margin: 18px 0 10px;
+}
+
+.interest-card p,
+.feature-card p {
+    color: var(--muted);
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* ==========================================================
+   LINKS DE ESTUDO
+   ========================================================== */
+
+.study {
+    background-color: var(--sand);
+}
+
+.study-list {
+    margin-top: 35px;
+}
+
+.study-list a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 26px 6px;
+    border-bottom: 1px solid var(--latte);
+    text-decoration: none;
+    color: var(--espresso);
+    transition: padding-left 0.3s, color 0.3s;
+}
+
+.study-list a:first-child {
+    border-top: 1px solid var(--latte);
+}
+
+.study-list a:hover {
+    padding-left: 18px;
+    color: var(--caramel);
+}
+
+.study-list h3 {
+    font-family: var(--display);
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.study-list p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.study-list span {
+    flex-shrink: 0;
+    color: var(--caramel);
+    font-size: 22px;
+}
+
+/* ==========================================================
+   INSPIRAÇÃO
+   ========================================================== */
+
+.inspiration {
+    padding: 110px var(--pad-x);
+    background-color: var(--coffee);
+    color: var(--bg);
+}
+
+.inspiration .section-label {
+    background-color: rgba(247, 241, 232, 0.14);
+    color: var(--bg);
+}
+
+.inspiration h2 {
+    max-width: 660px;
+    color: var(--bg);
+}
+
+.inspiration p:not(.section-label) {
+    max-width: 640px;
+    color: #EADFCF;
+    font-size: 18px;
+    line-height: 1.85;
+    margin-bottom: 15px;
+}
+
+.inspiration .inspiration-detail {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 7px 18px;
+    border: 1px solid rgba(247, 241, 232, 0.5);
+    border-radius: 999px;
+    font-size: 14px;
+    letter-spacing: 0;
+}
+
+/* ==========================================================
+   CONTATO
+   ========================================================== */
+
+.contact {
+    background-color: var(--espresso);
+    color: var(--bg);
+}
+
+.contact .section-label {
+    background-color: rgba(247, 241, 232, 0.12);
+    color: var(--latte);
+}
+
+.contact h2 {
+    color: var(--bg);
+}
+
+.contact > p:not(.section-label) {
+    color: #D6C8B6;
+    margin-bottom: 32px;
+}
+
+.contact .button {
+    background-color: var(--bg);
+    color: var(--espresso);
+}
+
+.contact .button:hover {
+    background-color: var(--latte);
+}
+
+/* ==========================================================
+   RODAPÉ
+   ========================================================== */
+
+footer {
+    padding: 28px 25px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* ==========================================================
+   PÁGINA DO MARÉ SEGURA
+   ========================================================== */
+
+.project-detail {
+    padding: 60px var(--pad-x) 100px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 50px;
+    color: var(--coffee);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    border-bottom: 1px solid var(--caramel);
+    padding-bottom: 2px;
+    transition: color 0.25s;
+}
+
+.back-link:hover {
+    color: var(--caramel);
+}
+
+.project-detail > h1 {
+    font-family: var(--display);
+    font-size: clamp(48px, 8vw, 92px);
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.03em;
+}
+
+.project-intro {
+    max-width: 620px;
+    font-size: 19px;
+    color: var(--muted);
+    margin: 22px 0 42px;
+}
+
+.project-banner {
+    background-color: var(--sand);
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(51, 36, 28, 0.12);
+    overflow: hidden;
+    margin-bottom: 80px;
+}
+
+.project-banner img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.detail-section {
+    margin-bottom: 75px;
+}
+
+.detail-section h2 {
+    font-family: var(--display);
+    font-size: clamp(28px, 4vw, 36px);
+    font-weight: 500;
+    letter-spacing: -0.015em;
+    margin-bottom: 20px;
+}
+
+.detail-section > p:not(.section-label) {
+    max-width: 680px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+.feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.technology-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.technology-list span {
+    padding: 10px 20px;
+    background-color: var(--sand);
+    color: var(--coffee);
+    border: 1px solid var(--latte);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* ---------- Botão da página do Maré Segura ---------- */
+
+.banner-link {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.banner-link p {
+    color: var(--coffee);
+    margin-bottom: 20px;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+/* ==========================================================
+   RESPONSIVIDADE (celular e tablet)
+   ========================================================== */
+
+@media (max-width: 800px) {
+
+    :root {
+        --pad-x: 6%;
+    }
+
+    .about,
+    .projects,
+    .interests,
+    .study,
+    .inspiration,
+    .contact {
+        padding: 70px var(--pad-x);
+    }
+
+    .project-detail {
+        padding: 40px var(--pad-x) 70px;
+    }
+
+    /* menu hambúrguer */
+    .menu-toggle {
+        display: block;
+        border: none;
+        background: none;
+        font-size: 26px;
+        cursor: pointer;
+        color: var(--espresso);
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 18px;
+        padding: 25px;
+        text-align: center;
+        background-color: var(--bg);
+        border-bottom: 1px solid var(--line);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    /* início */
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        min-height: 0;
+        padding: 60px var(--pad-x) 70px;
+        gap: 50px;
+    }
+
+    .hero-visual {
+        align-self: center;
+    }
+
+    .visual-circle {
+        width: 250px;
+        height: 250px;
+    }
+
+    /* grades */
+    .project-grid,
+    .interest-grid,
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Quem prefere menos movimento não vê a animação */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .hero-visual {
+        animation: none;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
