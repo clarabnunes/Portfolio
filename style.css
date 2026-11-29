@@ -1,5 +1,17 @@
 /* CONFIGURAÇÕES GERAIS */
 
+:root {
+    --terracota: #bb635d;
+    --terracota-escuro: #773F3B;
+    --fundo: #F7F2EB;
+    --fundo-secundario: #E9DCD3;
+    --detalhe: #B48A78;
+    --texto: #282421;
+    --texto-suave: #70645E;
+    --borda: #D9C9BD;
+    --branco: #FFFFFF;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -8,8 +20,8 @@
 }
 
 body {
-    background-color: #F3F0E9;
-    color: #20251F;
+    background-color: var(--fundo);
+    color: var(--texto);
     font-family: Arial, sans-serif;
     line-height: 1.6;
 }
@@ -22,7 +34,7 @@ img {
 
 header {
     padding: 25px 8%;
-    border-bottom: 1px solid #D7D3C9;
+    border-bottom: 1px solid var(--borda);
 }
 
 .navbar {
@@ -35,7 +47,7 @@ header {
     font-family: Georgia, serif;
     font-size: 23px;
     font-weight: bold;
-    color: #20251F;
+    color: var(--texto);
     text-decoration: none;
 }
 
@@ -46,14 +58,14 @@ header {
 }
 
 .nav-links a {
-    color: #20251F;
+    color: var(--texto);
     text-decoration: none;
     font-size: 13px;
     transition: 0.3s;
 }
 
 .nav-links a:hover {
-    color: #426B50;
+    color: var(--terracota);
 }
 
 .menu-toggle {
@@ -64,8 +76,8 @@ header {
 
 .button {
     display: inline-block;
-    background-color: #426B50;
-    color: white;
+    background-color: var(--terracota);
+    color: var(--branco);
     padding: 15px 23px;
     text-decoration: none;
     font-size: 13px;
@@ -74,7 +86,7 @@ header {
 }
 
 .button:hover {
-    background-color: #294A36;
+    background-color: var(--terracota-escuro);
     transform: translateY(-3px);
 }
 
@@ -82,7 +94,7 @@ header {
 
 .subtitle,
 .section-label {
-    color: #426B50;
+    color: var(--terracota);
     font-size: 11px;
     font-weight: bold;
     letter-spacing: 2px;
@@ -97,7 +109,7 @@ section h2 {
 }
 
 .section-description {
-    color: #66665F;
+    color: var(--texto-suave);
     line-height: 1.8;
     max-width: 600px;
     margin-bottom: 35px;
@@ -126,11 +138,11 @@ section h2 {
 }
 
 .hero h1 span {
-    color: #426B50;
+    color: var(--terracota);
 }
 
 .description {
-    color: #66665F;
+    color: var(--texto-suave);
     line-height: 1.8;
     max-width: 450px;
     margin-bottom: 30px;
@@ -142,7 +154,7 @@ section h2 {
 
 .hero-image {
     width: 100%;
-    max-width: 480px;
+    max-width: 800px;
     height: auto;
     display: block;
 }
@@ -151,12 +163,12 @@ section h2 {
 
 .about {
     padding: 100px 10%;
-    background-color: #E9E6DD;
+    background-color: var(--fundo-secundario);
 }
 
 .about p:not(.section-label) {
     max-width: 650px;
-    color: #66665F;
+    color: var(--texto-suave);
     line-height: 1.9;
 }
 
@@ -174,18 +186,20 @@ section h2 {
 }
 
 .interest-card {
-    background-color: #E9E6DD;
+    background-color: var(--fundo-secundario);
     padding: 30px;
     border-radius: 5px;
     transition: 0.3s;
+    border: 1px solid transparent;
 }
 
 .interest-card:hover {
     transform: translateY(-5px);
+    border-color: var(--detalhe);
 }
 
 .interest-card span {
-    color: #426B50;
+    color: var(--terracota);
     font-size: 12px;
 }
 
@@ -195,7 +209,7 @@ section h2 {
 }
 
 .interest-card p {
-    color: #66665F;
+    color: var(--texto-suave);
     line-height: 1.7;
     font-size: 14px;
 }
@@ -214,20 +228,22 @@ section h2 {
 }
 
 .project-card {
-    background-color: #E9E6DD;
+    background-color: var(--fundo-secundario);
     padding: 35px;
     min-height: 260px;
     border-radius: 5px;
     transition: 0.3s;
+    border: 1px solid transparent;
 }
 
 .project-card:hover {
     transform: translateY(-7px);
+    border-color: var(--detalhe);
 }
 
 .project-card span {
     font-size: 10px;
-    color: #426B50;
+    color: var(--terracota);
     letter-spacing: 1px;
 }
 
@@ -238,21 +254,21 @@ section h2 {
 }
 
 .project-card p {
-    color: #66665F;
+    color: var(--texto-suave);
     line-height: 1.7;
     font-size: 14px;
     margin-bottom: 25px;
 }
 
 .project-card a {
-    color: #426B50;
+    color: var(--terracota-escuro);
     text-decoration: none;
     font-size: 13px;
     font-weight: bold;
 }
 
 .project-card a:hover {
-    color: #294A36;
+    color: var(--terracota);
 }
 
 /* ESTUDOS */
@@ -260,7 +276,7 @@ section h2 {
 .studies,
 .study {
     padding: 100px 10%;
-    background-color: #E9E6DD;
+    background-color: var(--fundo-secundario);
 }
 
 .study-list {
@@ -273,15 +289,15 @@ section h2 {
     align-items: center;
     gap: 20px;
     padding: 25px 10px;
-    border-bottom: 1px solid #C9C6BC;
+    border-bottom: 1px solid var(--borda);
     text-decoration: none;
-    color: #20251F;
+    color: var(--texto);
     transition: 0.3s;
 }
 
 .study-list a:hover {
     padding-left: 20px;
-    color: #426B50;
+    color: var(--terracota);
 }
 
 .study-list h3 {
@@ -290,25 +306,26 @@ section h2 {
 }
 
 .study-list p {
-    color: #66665F;
+    color: var(--texto-suave);
     font-size: 13px;
 }
 
 .study-list span {
-    color: #426B50;
+    color: var(--terracota);
     font-size: 22px;
 }
+
 
 /* INSPIRAÇÕES */
 
 .inspiration {
     padding: 110px 10%;
-    background-color: #426B50;
-    color: white;
+    background-color: #E9DCD3;
+    color: #282421;
 }
 
 .inspiration .section-label {
-    color: #DCE5D4;
+    color: #bb635d;
 }
 
 .inspiration h2 {
@@ -316,12 +333,13 @@ section h2 {
     font-size: clamp(32px, 4vw, 42px);
     max-width: 650px;
     margin-bottom: 25px;
+    color: #282421;
 }
 
 .inspiration p:not(.section-label) {
     max-width: 650px;
     line-height: 1.9;
-    color: #E7EDE5;
+    color: #70645E;
     margin-bottom: 15px;
 }
 
@@ -330,30 +348,35 @@ section h2 {
     margin-top: 35px;
     font-size: 11px;
     letter-spacing: 2px;
+    color: #bb635d;
 }
+
+
 
 /* CONTATO */
 
 .contact {
     padding: 100px 10%;
-    background-color: #20251F;
-    color: white;
+    background-color: #F7F2EB;
+    color: #282421;
+    border-top: 1px solid #D9C9BD;
 }
 
 .contact h2 {
-    color: #F3F0E9;
+    color: #282421;
 }
 
 .contact .section-label {
-    color: #A9C5A8;
+    color: #bb635d;
 }
 
 .contact p:not(.section-label) {
-    color: #C7C7BE;
+    color: #70645E;
     max-width: 650px;
     line-height: 1.9;
     margin-bottom: 30px;
 }
+
 
 /* PÁGINA DO MARÉ SEGURA */
 
@@ -363,13 +386,13 @@ section h2 {
 
 .back-link {
     display: inline-block;
-    color: #426B50;
+    color: var(--terracota);
     text-decoration: none;
     margin-bottom: 55px;
 }
 
 .back-link:hover {
-    color: #294A36;
+    color: var(--terracota-escuro);
 }
 
 .project-detail > h1 {
@@ -379,17 +402,17 @@ section h2 {
 }
 
 .project-detail > h1 span {
-    color: #426B50;
+    color: var(--terracota);
 }
 
 .project-intro {
     font-size: 18px;
-    color: #66665F;
+    color: var(--texto-suave);
     margin: 20px 0 40px;
 }
 
 .project-banner {
-    background-color: #DCE5D4;
+    background-color: #F7F2EB;
     border-radius: 8px;
     overflow: hidden;
     margin-bottom: 80px;
@@ -403,21 +426,30 @@ section h2 {
 
 /* BOTÃO ABAIXO DA IMAGEM DO MARÉ SEGURA */
 
+/* BOTÃO ABAIXO DA IMAGEM */
+
 .banner-link {
     text-align: center;
-    padding: 35px 20px;
-}
-
-.banner-link p {
-    color: #426B50;
-    margin-bottom: 20px;
-    font-size: 16px;
-    font-weight: bold;
+    padding: 20px 20px 60px;
+    background-color: transparent;
 }
 
 .banner-link .button {
+    display: inline-block;
+    background-color: #bb635d;
+    color: white;
+    padding: 16px 30px;
+    text-decoration: none;
+    font-size: 13px;
     border-radius: 3px;
+    transition: 0.3s;
 }
+
+.banner-link .button:hover {
+    background-color: #773F3B;
+    transform: translateY(-3px);
+}
+
 
 /* SEÇÕES DETALHADAS DO PROJETO */
 
@@ -434,7 +466,7 @@ section h2 {
 .detail-section p:not(.section-label) {
     max-width: 750px;
     line-height: 1.9;
-    color: #66665F;
+    color: var(--texto-suave);
 }
 
 /* CARDS DE FUNCIONALIDADES */
@@ -447,7 +479,7 @@ section h2 {
 }
 
 .feature-card {
-    background-color: #E9E6DD;
+    background-color: var(--fundo-secundario);
     padding: 30px;
     border-radius: 5px;
     transition: 0.3s;
@@ -463,7 +495,7 @@ section h2 {
 }
 
 .feature-card p {
-    color: #66665F;
+    color: var(--texto-suave);
     line-height: 1.7;
     font-size: 14px;
 }
@@ -478,8 +510,8 @@ section h2 {
 
 .technology-list span {
     padding: 12px 20px;
-    background-color: #DCE5D4;
-    color: #426B50;
+    background-color: var(--fundo-secundario);
+    color: var(--terracota-escuro);
     border-radius: 30px;
     font-size: 13px;
 }
@@ -490,8 +522,8 @@ footer {
     padding: 25px;
     text-align: center;
     font-size: 12px;
-    color: #66665F;
-    background-color: #F3F0E9;
+    color: var(--texto-suave);
+    background-color: var(--fundo);
 }
 
 /* RESPONSIVIDADE */
@@ -506,11 +538,11 @@ footer {
         top: 75px;
         right: 0;
         left: 0;
-        background-color: #F3F0E9;
+        background-color: var(--fundo);
         padding: 25px;
         flex-direction: column;
         text-align: center;
-        border-bottom: 1px solid #D7D3C9;
+        border-bottom: 1px solid var(--borda);
         z-index: 10;
     }
 
@@ -524,7 +556,7 @@ footer {
         background: none;
         font-size: 25px;
         cursor: pointer;
-        color: #20251F;
+        color: var(--texto);
     }
 
     /* Início */
@@ -597,3 +629,4 @@ footer {
         font-size: 16px;
     }
 }
+
