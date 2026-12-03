@@ -22,6 +22,7 @@
 Este site reúne quem eu sou, o que estou aprendendo e os projetos que já desenvolvi. Ele foi criado como forma de praticar desenvolvimento web e também de mostrar meu trabalho para quem quiser me conhecer melhor.
 
 
+
 **Estrutura**
 
 - Sobre
@@ -30,6 +31,8 @@ Este site reúne quem eu sou, o que estou aprendendo e os projetos que já desen
 - Estudos
 - Inspirações
 - Contato
+
+
 
 **Como rodar localmente**
 
@@ -40,6 +43,8 @@ Este site reúne quem eu sou, o que estou aprendendo e os projetos que já desen
 
 Não precisa instalar nada.
 
+
+
 **Qualquer dúvida, contate:**
 
 <p>
@@ -49,4 +54,4 @@ Não precisa instalar nada.
 
 ---
 
-<p align="center">Feito com 🌸 por Clara Nunes</p>
+<p align="center">Feito com carinho, por Clara Nunes</p>
