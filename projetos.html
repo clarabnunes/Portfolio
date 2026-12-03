@@ -5,106 +5,109 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Projetos | Meu Portfólio</title>
+    <title>Projetos | Clara Nunes</title>
 
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- MENU -->
     <header>
         <nav class="navbar">
 
-            <a href="index.html" class="logo">meu portfólio.</a>
+            <div class="brand-area">
+                <a href="index.html" class="logo">clara nunes.</a>
+                <a href="index.html" class="home-link">← INÍCIO</a>
+            </div>
 
-            <button class="menu-toggle" id="menu-toggle"
-                aria-label="Abrir menu" aria-expanded="false">
-                ☰
-            </button>
-
-            <ul class="nav-links" id="nav-links">
-                <li><a href="index.html">Início</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="interesses.html">Interesses</a></li>
-                <li><a href="projetos.html">Projetos</a></li>
-                <li><a href="estudos.html">Estudos</a></li>
-                <li><a href="inspiracoes.html">Inspirações</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
+            <a href="contato.html" class="contact-link">CONTATO ↗</a>
 
         </nav>
     </header>
 
-    <!-- PROJETOS -->
-    <main>
+    <main class="projects-page">
 
-        <section class="projects">
+        <section class="projects-section">
 
-            <p class="section-label">03 — MEU TRABALHO</p>
+            <div class="projects-heading">
+                <p class="section-label">05 — MEUS PROJETOS</p>
 
-            <h2>Projetos em destaque.</h2>
+                <h1>Ideias que ganharam forma.</h1>
 
-            <p class="section-description">
-                Conheça alguns dos projetos que desenvolvi
-                durante minha trajetória em Ciência da Computação.
-                Cada experiência representa uma oportunidade
-                de aprender e colocar conhecimentos em prática.
-            </p>
+                <p class="section-description">
+                    Conheça alguns projetos que desenvolvi ao longo da minha trajetória.
+                </p>
+            </div>
 
             <div class="project-grid">
 
-                <!-- COFRESEGURO -->
+                <!-- PROJETO MARÉ SEGURA -->
                 <article class="project-card">
 
-                    <span>01 / PYTHON</span>
+                    <a href="mare-segura.html" class="project-image-link">
+                        <div class="project-image">
+                            <img src="imagens/mare-segura.png"
+                                 alt="Protótipo do projeto Maré Segura">
+                        </div>
+                    </a>
 
-                    <h3>CofreSeguro</h3>
+                    <div class="project-card-content">
 
-                    <p>
-                        Gerenciador de credenciais desenvolvido
-                        em Python, com funcionalidades de cadastro,
-                        consulta, edição e exclusão, além de análise
-                        da força das senhas.
-                    </p>
+                        <div class="project-card-heading">
+                            <h2>Maré Segura</h2>
+                            <a href="mare-segura.html"
+                               class="project-arrow"
+                               aria-label="Conhecer o projeto Maré Segura">
+                                ↗
+                            </a>
+                        </div>
 
-                    <a href="contato.html">Saiba mais ↗</a>
+                        <p>
+                            Totem informativo e interativo desenvolvido para
+                            contribuir com a segurança dos banhistas na orla do Recife.
+                        </p>
 
+                    </div>
                 </article>
 
-                <!-- MARÉ SEGURA -->
+
+                <!-- PROJETO COFRESEGURO -->
                 <article class="project-card">
 
-                    <span>02 / ARDUINO</span>
+                    <a href="https://github.com/gabrielevalenca/cofreseguro"
+                       class="project-image-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <div class="project-image">
+                            <img src="imagens/cofreseguro.png"
+                                 alt="Prévia da interface do projeto CofreSeguro">
+                        </div>
+                    </a>
 
-                    <h3>Maré Segura</h3>
+                    <div class="project-card-content">
 
-                    <p>
-                        Proposta de um totem tecnológico para
-                        orientar banhistas e facilitar o acesso
-                        a informações sobre as condições do mar
-                        e a segurança na orla do Recife.
-                    </p>
+                        <div class="project-card-heading">
+                            <h2>CofreSeguro</h2>
 
-                    <a href="mare-segura.html">Saiba mais ↗</a>
+                            <a href="https://github.com/gabrielevalenca/cofreseguro"
+                               class="project-github"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                <span>GitHub</span>
+                                <span>↗</span>
+                            </a>
+                        </div>
 
-                </article>
+                        <p>
+                            Gerenciador de credenciais desenvolvido em Python,
+                            com funcionalidades de cadastro, consulta e avaliação
+                            da segurança de senhas.
+                        </p>
 
-                <!-- PRÓXIMO PROJETO -->
-                <article class="project-card">
-
-                    <span>03 / EM BREVE</span>
-
-                    <h3>Próximo projeto</h3>
-
-                    <p>
-                        Novas ideias e experiências em
-                        desenvolvimento. Em breve, mais projetos
-                        serão apresentados por aqui.
-                    </p>
-
-                    <a href="contato.html">Em construção ↗</a>
-
+                    </div>
                 </article>
 
             </div>
@@ -112,14 +115,11 @@
         </section>
 
     </main>
-
-    <!-- RODAPÉ -->
     <footer>
-        <p>© <span id="year"></span> Meu Portfólio</p>
+        <p><span id="year"></span> | Clara Nunes. </p>
     </footer>
-
     <script src="script.js"></script>
 
 </body>
 </html>
-```
+
