@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Estudos | Meu Portfólio</title>
+    <title>Estudos | Clara Nunes</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -15,76 +15,114 @@
 
     <header>
         <nav class="navbar">
+            <div class="brand-area">
+                <a href="index.html" class="logo">clara nunes.</a>
+                <a href="index.html" class="home-link">← INÍCIO</a>
+            </div>
 
-            <a href="index.html" class="logo">meu portfólio.</a>
-
-            <button class="menu-toggle" id="menu-toggle"
-                aria-label="Abrir menu" aria-expanded="false">
-                ☰
-            </button>
-
-            <ul class="nav-links" id="nav-links">
-                <li><a href="index.html">Início</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="interesses.html">Interesses</a></li>
-                <li><a href="projetos.html">Projetos</a></li>
-                <li><a href="estudos.html">Estudos</a></li>
-                <li><a href="inspiracoes.html">Inspirações</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-
+            <a href="contato.html" class="contact-link">CONTATO ↗</a>
         </nav>
     </header>
 
-    <main>
+    <main class="studies-page">
 
-        <section class="studies">
+        <section class="studies-section">
 
-            <p class="section-label">04 — ESTUDOS E APRENDIZADOS</p>
+            <div class="studies-heading">
+                <p class="section-label">03 — ESTUDOS E APRENDIZADOS</p>
 
-            <h2>Aprendizado em construção.</h2>
+                <h1>Conhecimento em <span>construção.</span></h1>
 
-            <p class="section-description">
-                Alguns dos recursos que utilizo para estudar,
-                praticar e desenvolver minhas habilidades.
-            </p>
+                <p class="section-description">
+                    Aqui estão algumas das plataformas e ferramentas
+                    que utilizo para estudar, praticar e desenvolver
+                    minhas habilidades.
+                </p>
+            </div>
 
-            <div class="study-list">
+            <div class="study-grid">
 
-                <a href="https://developer.mozilla.org/pt-BR/"
+                <a class="study-card" href="https://developer.mozilla.org/pt-BR/"
                    target="_blank" rel="noopener noreferrer">
-                    <div>
-                        <h3>MDN Web Docs</h3>
-                        <p>Documentação de HTML, CSS e JavaScript.</p>
+
+                    <div class="study-card-top">
+                        <span class="study-number">01 / DOCUMENTAÇÃO</span>
+                        <span class="study-arrow">↗</span>
                     </div>
-                    <span>↗</span>
+
+                    <div class="study-card-content">
+                        <h2>MDN Web Docs</h2>
+                        <p>
+                            Documentação e referências para aprender
+                            e aprofundar conhecimentos em HTML, CSS
+                            e JavaScript.
+                        </p>
+                    </div>
+
+                    <span class="study-category">DESENVOLVIMENTO WEB</span>
+
                 </a>
 
-                <a href="https://exercism.org/tracks/python"
+                <a class="study-card" href="https://exercism.org/tracks/python"
                    target="_blank" rel="noopener noreferrer">
-                    <div>
-                        <h3>Exercism</h3>
-                        <p>Exercícios práticos de Python.</p>
+
+                    <div class="study-card-top">
+                        <span class="study-number">02 / PRÁTICA</span>
+                        <span class="study-arrow">↗</span>
                     </div>
-                    <span>↗</span>
+
+                    <div class="study-card-content">
+                        <h2>Exercism</h2>
+                        <p>
+                            Exercícios de programação para praticar
+                            lógica, desenvolver habilidades e
+                            aprofundar meus estudos em Python.
+                        </p>
+                    </div>
+
+                    <span class="study-category">PROGRAMAÇÃO</span>
+
                 </a>
 
-                <a href="https://www.tinkercad.com/"
+                <a class="study-card" href="https://www.tinkercad.com/"
                    target="_blank" rel="noopener noreferrer">
-                    <div>
-                        <h3>Tinkercad</h3>
-                        <p>Simulação de circuitos e Arduino.</p>
+
+                    <div class="study-card-top">
+                        <span class="study-number">03 / EXPERIMENTAÇÃO</span>
+                        <span class="study-arrow">↗</span>
                     </div>
-                    <span>↗</span>
+
+                    <div class="study-card-content">
+                        <h2>Tinkercad</h2>
+                        <p>
+                            Simulação de circuitos eletrônicos e
+                            experimentação com Arduino.
+                        </p>
+                    </div>
+
+                    <span class="study-category">ELETRÔNICA E ARDUINO</span>
+
                 </a>
 
-                <a href="https://www.netacad.com/"
+                <a class="study-card" href="https://www.netacad.com/"
                    target="_blank" rel="noopener noreferrer">
-                    <div>
-                        <h3>Cisco Networking Academy</h3>
-                        <p>Cursos e conteúdos sobre tecnologia.</p>
+
+                    <div class="study-card-top">
+                        <span class="study-number">04 / FORMAÇÃO</span>
+                        <span class="study-arrow">↗</span>
                     </div>
-                    <span>↗</span>
+
+                    <div class="study-card-content">
+                        <h2>Cisco Networking Academy</h2>
+                        <p>
+                            Cursos e conteúdos para explorar redes,
+                            infraestrutura e diferentes áreas
+                            da tecnologia.
+                        </p>
+                    </div>
+
+                    <span class="study-category">TECNOLOGIA</span>
+
                 </a>
 
             </div>
@@ -94,11 +132,11 @@
     </main>
 
     <footer>
-        <p>© <span id="year"></span> Meu Portfólio</p>
+        <p> <span id="year"></span> | Clara Nunes</p>
+        <p>Ciência da Computação</p>
     </footer>
 
     <script src="script.js"></script>
 
 </body>
 </html>
-```
