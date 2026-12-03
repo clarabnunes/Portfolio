@@ -20,10 +20,7 @@
 
 ### 🌐 Projetos 1 | 2026
 
-Site do Maré segura
-<a href="https://sites.google.com/cesar.school/projetos-1-grupo-3-2026/home">
-  <img src="https://cdn.simpleicons.org/googlesites/4285F4" height="40" alt="Site Projetos 1">
-</a>
+[![Maré Segura](https://img.shields.io/badge/-%20-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://sites.google.com/cesar.school/projetos-1-grupo-3-2026/home)
 
 **Linguagens** 💻
 
