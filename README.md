@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://LINK_DO_SITE_NO_AR">🔗 Ver o portfólio online</a>
+  <a href="https://clarabnunes.github.io/Portfolio/">🔗 Ver o portfólio online</a>
 </p>
 
 ---
