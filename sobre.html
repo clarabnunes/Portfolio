@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Sobre | Meu Portfólio</title>
+    <title>Sobre | Clara Nunes</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -13,47 +14,91 @@
 
     <header>
         <nav class="navbar">
-            <a href="index.html" class="logo">meu portfólio.</a>
+            <div class="brand-area">
+                <a href="index.html" class="logo">clara nunes.</a>
+                <a href="index.html" class="home-link">← INÍCIO</a>
+            </div>
 
-            <button class="menu-toggle" id="menu-toggle"
-                aria-label="Abrir menu" aria-expanded="false">
-                ☰
-            </button>
-
-            <ul class="nav-links" id="nav-links">
-                <li><a href="index.html">Início</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="interesses.html">Interesses</a></li>
-                <li><a href="projetos.html">Projetos</a></li>
-                <li><a href="estudos.html">Estudos</a></li>
-                <li><a href="inspiracoes.html">Inspirações</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
+            <a href="contato.html" class="contact-link">CONTATO ↗</a>
         </nav>
     </header>
 
-    <main>
+    <main class="about-page">
 
-        <section class="about">
-
-            <p class="section-label">01 — SOBRE MIM</p>
-
-            <h2>Um pouco sobre quem sou.</h2>
-
-            <p>
-                Sou estudante de Ciência da Computação na
-                CESAR School e estou construindo minha
-                trajetória na tecnologia. Gosto de aprender,
-                explorar novas ideias e transformar conhecimentos
-                em projetos reais.
+        <div class="about-heading">
+            <p class="about-label">01 — SOBRE MIM</p>
+            <h1>Prazer, <span>Clara.</span></h1>
+            <p class="about-subtitle">
+                Um pouco de quem sou e do caminho que estou construindo.
             </p>
+        </div>
+
+        <section class="identity-area">
+
+            <div class="identity-decoration">
+                <span>CLARA</span>
+                <span>NUNES</span>
+            </div>
+
+            <div class="identity-card">
+
+                <div class="card-clip">
+                    <div class="clip-ring"></div>
+                    <div class="clip-body"></div>
+                </div>
+
+                <div class="card-content">
+
+                    <div class="card-name">
+                        <p>Meu espaço, minha trajetória</p>
+                        <h2>Clara Nunes</h2>
+                    </div>
+
+                    <div class="photo-frame">
+                        <img
+                            src="imagens/minha-foto.jpeg"
+                            alt="Foto de Clara Nunes"
+                        >
+                    </div>
+
+                    <div class="card-information">
+                        <h3>Ciência da Computação</h3>
+                        <p>CESAR School</p>
+                        <div class="card-line"></div>
+                        <span>TECNOLOGIA · CRIATIVIDADE · APRENDIZADO</span>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="about-description">
+
+                <p class="description-label">UM POUCO SOBRE MIM</p>
+
+                <h2>Aprender, explorar e transformar ideias.</h2>
+
+                <p>
+                    Sou estudante de Ciência da Computação na
+                    CESAR School e estou construindo minha trajetória
+                    na tecnologia.
+                </p>
+
+                <p>
+                    Gosto de aprender, explorar novas ideias e
+                    transformar conhecimentos em projetos reais.
+                    Acredito que cada experiência é uma oportunidade
+                    de descobrir novas possibilidades e desenvolver
+                    soluções que façam diferença.
+                </p>
+            </div>
 
         </section>
 
     </main>
 
     <footer>
-        <p>© <span id="year"></span> Meu Portfólio</p>
+        <p><span id="year"></span> | Clara Nunes</p>
+        <p>Ciência da Computação</p>
     </footer>
 
     <script src="script.js"></script>
