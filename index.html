@@ -1,82 +1,82 @@
-
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Meu Portfólio | Início</title>
+    <title>Meu Portfólio | Clara Nunes</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
+    <header class="header">
         <nav class="navbar">
-            <a href="index.html" class="logo">meu portfólio.</a>
 
-            <button class="menu-toggle" id="menu-toggle"
-                aria-label="Abrir menu" aria-expanded="false">
-                ☰
-            </button>
+            <a href="index.html" class="logo">clara nunes.</a>
 
-            <ul class="nav-links" id="nav-links">
-                <li><a href="index.html">Início</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="interesses.html">Interesses</a></li>
-                <li><a href="projetos.html">Projetos</a></li>
-                <li><a href="estudos.html">Estudos</a></li>
-                <li><a href="inspiracoes.html">Inspirações</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
+            <a href="contato.html" class="contact-link">
+                CONTATO ↗
+            </a>
+
         </nav>
     </header>
 
     <main>
 
-        <section class="hero" id="inicio">
+        <section class="archive">
 
-            <div class="hero-content">
+            <div class="archive-intro">
+                <p>Meu portfólio</p>
+                <h1>Um pouco de tudo que me constrói.</h1>
+            </div>
 
-                <p class="subtitle">
-                    OLÁ, EU SOU CLARA NUNES
-                </p>
+            <div class="folder-stack">
 
-                <h1>
-                    Transformando ideias em
-                    <span>experiências digitais.</span>
-                </h1>
+                <!-- Pasta Sobre -->
+                <a href="sobre.html" class="folder folder-about">
+                    <span class="folder-tab">SOBRE</span>
+                    <div class="folder-paper"></div>
+                </a>
 
-                <p class="description">
-                    Sou estudante de Ciência da Computação,
-                    aprendendo cada dia mais sobre tecnologia,
-                    criatividade e desenvolvimento de soluções.
-                </p>
+                <!-- Pasta Interesses -->
+                <a href="interesses.html" class="folder folder-interests">
+                    <span class="folder-tab">INTERESSES</span>
+                    <div class="folder-paper"></div>
+                </a>
 
-                <a href="projetos.html" class="button">
-                    Conheça meus projetos ↗
+                <!-- Pasta Estudos -->
+                <a href="estudos.html" class="folder folder-studies">
+                    <span class="folder-tab">ESTUDOS</span>
+                    <div class="folder-paper"></div>
+                </a>
+
+                <!-- Pasta Inspirações -->
+                <a href="inspiracoes.html" class="folder folder-inspirations">
+                    <span class="folder-tab">INSPIRAÇÕES</span>
+                    <div class="folder-paper"></div>
+                </a>
+
+                <!-- Pasta Projetos -->
+                <a href="projetos.html" class="folder folder-projects">
+                    <span class="folder-tab">PROJETOS</span>
+                    <div class="folder-paper"></div>
                 </a>
 
             </div>
 
-            <div class="hero-visual">
-
-                <img
-                    src="imagens/principal.jpg"
-                    alt="Ilustração de uma estudante de programação"
-                    class="hero-image"
-                >
-
-            </div>
+            <p class="archive-caption">
+                EXPLORE MEU PORTFÓLIO — CLIQUE NAS PASTAS
+            </p>
 
         </section>
 
     </main>
 
     <footer>
-        <p>© <span id="year"></span> Meu Portfólio</p>
+        <p> <span id="year"></span> | Clara Nunes</p>
+        <p>Ciência da Computação</p>
     </footer>
 
     <script src="script.js"></script>
