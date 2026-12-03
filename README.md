@@ -1,4 +1,4 @@
-<h1 align="center">Portfólio | Clara Nunes 🌸</h1>
+<h1 align="center">Portfólio | Clara Nunes </h1>
 
 <p align="center">
   Meu portfólio... feito do zero com HTML, CSS e JavaScript.
