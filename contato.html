@@ -1,23 +1,133 @@
-<main>
+<!DOCTYPE html>
+<html lang="pt-BR">
 
-    <section class="contact">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <p class="section-label">06 — VAMOS CONVERSAR?</p>
+    <title>Contato | Clara Nunes</title>
 
-        <h2>Vamos criar algo juntos?</h2>
+    <link rel="stylesheet" href="style.css">
 
-        <p>
-            Estou aberta a conhecer pessoas, trocar
-            experiências e descobrir novas oportunidades.
-        </p>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+</head>
 
-        <a href="https://br.linkedin.com/in/clarabnunes"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="button">
-            Entre em contato ↗
-        </a>
+<body>
 
-    </section>
+    <header>
+        <nav class="navbar">
 
-</main>
+            <div class="brand-area">
+                <a href="index.html" class="logo">clara nunes.</a>
+                <a href="index.html" class="home-link">← INÍCIO</a>
+            </div>
+
+            <a href="contato.html" class="contact-link">CONTATO ↗</a>
+
+        </nav>
+    </header>
+
+    <main class="contact-page">
+
+        <section class="contact-intro">
+
+            <p class="contact-label">06 — CONTATO</p>
+
+            <h1>Vamos conversar<span>?</span></h1>
+
+            <p class="contact-description">
+                Estou aberta a conhecer pessoas, trocar experiências
+                e descobrir novas oportunidades. Se quiser conversar,
+                deixe uma mensagem!
+            </p>
+
+            <div class="contact-social">
+
+                <p class="social-heading">VOCÊ TAMBÉM ME ENCONTRA EM</p>
+
+                <a href="https://github.com/gabrielevalenca"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="social-link">
+                    <span>GitHub</span>
+                    <span>↗</span>
+                </a>
+
+                <a href="mailto:SEUEMAIL@EXEMPLO.COM"
+                   class="social-link">
+                    <span>E-mail</span>
+                    <span>↗</span>
+                </a>
+
+                <a href="https://br.linkedin.com/in/clarabnunes"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="social-link">
+                    <span>LinkedIn</span>
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <section class="contact-form-area">
+
+            <p class="form-label">ENVIE UMA MENSAGEM</p>
+
+            <h2>Entre em contato.</h2>
+
+            <form class="contact-form"
+                  action="https://formspree.io/f/mbgyrobr"
+                  method="POST">
+
+                <div class="form-group">
+                    <label for="name">Nome</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="nome"
+                        placeholder="Como posso te chamar?"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="seuemail@exemplo.com"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Mensagem</label>
+                    <textarea
+                        id="message"
+                        name="mensagem"
+                        rows="4"
+                        placeholder="Escreva sua mensagem..."
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit">
+                    Enviar mensagem <span>↗</span>
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p> <span id="year"></span> | Clara Nunes.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
