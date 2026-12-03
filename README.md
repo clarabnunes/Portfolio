@@ -19,10 +19,11 @@
 ## Projetos
 
 ### 🌐 Projetos 1 | 2026
-Site do Maré segura
 
-![Google Sites](https://img.shields.io/badge/GOOGLE%20SITES-4285F4?style=for-the-badge&logo=googlesites&logoColor=white)
-🔗 [Acessar o site](https://sites.google.com/cesar.school/projetos-1-grupo-3-2026/home)
+Site do Maré segura
+<a href="https://sites.google.com/cesar.school/projetos-1-grupo-3-2026/home">
+  <img src="https://cdn.simpleicons.org/googlesites/4285F4" height="40" alt="Site Projetos 1">
+</a>
 
 **Linguagens** 💻
 
